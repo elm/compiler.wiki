@@ -1,6 +1,10 @@
 This page describes how to get started serving Elm code with a Yesod backend.
 
-After installing the `yesod-platform`, the first thing you'll need is the `elm-yesod` package ([docs](http://hackage.haskell.org/package/elm-yesod)) which makes it possible to easily embed Elm in Yesod. This package allows you to write Elm code *within* Haskell programs using QuasiQuoting. It also allows you to serve `.elm` files with minimal effort.  Install it with:
+After installing the `yesod-platform` with:
+
+    cabal install yesod-platform
+
+the first thing you'll need is the `elm-yesod` package ([docs](http://hackage.haskell.org/package/elm-yesod)) which makes it possible to easily embed Elm in Yesod. This package allows you to write Elm code *within* Haskell programs using QuasiQuoting. It also allows you to serve `.elm` files with minimal effort.  Install it with:
 
     cabal install elm-yesod
 
