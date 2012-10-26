@@ -1,3 +1,5 @@
+# Learning Elm
+
 To program in Elm you need to understand three things: how to display, compute, and react.
 
 ### Display
@@ -24,9 +26,10 @@ To program in Elm you need to understand three things: how to display, compute, 
   * Lifting Functions
   * Stateful Signals
   * Asynchronous Signals
+  * Automatons ([basic description](http://elm-lang.org/blog/announce/version-0.5.0.elm))
 
 
-## Serving Elm
+# Serving Elm
 
 Elm compiles down to HTML and JavaScript files, so you can serve Elm code with your existing infrastructure!
 
@@ -34,7 +37,8 @@ If you do not have existing infrastructure, the `elm-server` is a great way to s
 It is robust enough to be deployed on a VPS hosting service like Rackspace or Amazon's EC2.
 
 You can also use the server from [elm-lang.org](http://elm-lang.org/) as your starting point and customize
-it as necessary. See [here](https://github.com/evancz/elm-lang.org#elm-langorg-a-template-for-creating-websites-in-elm) for instructions.
+it as necessary. See [here](https://github.com/evancz/elm-lang.org#elm-langorg-a-template-for-creating-websites-in-elm) for instructions. Again, this can definitely be deployed to any VPS hosting service, and
+that is exactly what I do for [elm-lang.org](http://elm-lang.org/).
 
 If you want to write a custom server in Haskell, here are some helpful hints:
 
