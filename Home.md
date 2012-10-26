@@ -1,3 +1,5 @@
+This wiki is a collaborative effort. If you want to help explain things, please edit the wiki!
+
 # Learning Elm
 
 To program in Elm you need to understand three things: how to display, compute, and react.
