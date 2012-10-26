@@ -4,7 +4,7 @@ To program in Elm you need to understand three things: how to display, compute, 
 
 ### Display
 
-  * Graphics primitives (text, image, markdown, video) and their types.
+  * Graphics primitives (text, image, markdown, video)
   * Formatting an `Element`
   * Layout, putting `Elements` together.
   * Collage, easily use the HTML5 canvas
