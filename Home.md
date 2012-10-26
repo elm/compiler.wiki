@@ -3,7 +3,7 @@ This wiki is a collaborative effort. If you want to help explain things, please 
 # Learning Elm
 
 To program in Elm you need to understand three things: how to display, compute, and react. The following sections step through all of the language features you need to learn to master Elm. It is recommended that
-you learn them in the order they are listed.
+you learn them in the order they are listed. The [basic examples page](http://elm-lang.org/examples/Basic.elm) has small examples on almost all of these topics, so you can learn by example there.
 
 ### Display
 
