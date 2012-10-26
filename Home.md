@@ -1,4 +1,3 @@
-
 To program in Elm you need to understand three things: how to display, compute, and react.
 
 ### Display
@@ -21,6 +20,22 @@ To program in Elm you need to understand three things: how to display, compute, 
 
 ### React
 
-Some helpful hints on how to serve Elm code:
+  * [What is "Functional Reactive Programming"?](http://elm-lang.org/learn/What-is-FRP.elm)
+  * Lifting Functions
+  * Stateful Signals
+  * Asynchronous Signals
+
+
+## Serving Elm
+
+Elm compiles down to HTML and JavaScript files, so you can serve Elm code with your existing infrastructure!
+
+If you do not have existing infrastructure, the `elm-server` is a great way to set up a simple server.
+It is robust enough to be deployed on a VPS hosting service like Rackspace or Amazon's EC2.
+
+You can also use the server from [elm-lang.org](http://elm-lang.org/) as your starting point and customize
+it as necessary. See [here](https://github.com/evancz/elm-lang.org#elm-langorg-a-template-for-creating-websites-in-elm) for instructions.
+
+If you want to write a custom server in Haskell, here are some helpful hints:
 
 * [Elm + Yesod](https://github.com/evancz/Elm/wiki/Elm-with-Yesod:-Getting-Started)
