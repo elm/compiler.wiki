@@ -1,10 +1,8 @@
-Download the [Haskell Platform 2012.2.0.0](http://hackage.haskell.org/platform/) which will
-let you download and build the compiler. This should be pretty easy.
-
-Now run:
+Download the [Haskell Platform 2012.2.0.0](http://hackage.haskell.org/platform/) then run:
 
 ```bash
-cabal update ; cabal install elm
+cabal update
+cabal install elm
 ```
 
 ### Notes:
