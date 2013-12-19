@@ -1,3 +1,5 @@
+This page is home to install instructions for all platforms that have a nice alternative to the platform agnostic way. If you add a new platform, be sure to update the central README to link to that subsection.
+
 ### Platform Agnostic
 **Note for OS X 10.9 Maverics:** you must follow
 [these directions](http://justtesting.org/post/64947952690/the-glasgow-haskell-compiler-ghc-on-os-x-10-9)
