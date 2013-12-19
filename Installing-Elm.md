@@ -1,8 +1,8 @@
+### Platform Agnostic
 **Note for OS X 10.9 Maverics:** you must follow
 [these directions](http://justtesting.org/post/64947952690/the-glasgow-haskell-compiler-ghc-on-os-x-10-9)
 before continuing!
 
-### Platform Agnostic
 Download the [Haskell Platform 2012.2.0.0 or later](http://hackage.haskell.org/platform/).
 Once the Haskell Platform is installed:
 
