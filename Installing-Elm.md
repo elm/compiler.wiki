@@ -13,6 +13,7 @@ cabal update
 cabal install elm
 cabal install elm-server  # (Optional) For testing your code in a browser.
 cabal install elm-repl    # (Optional) For experimenting with elm in a REPL.
+cabal install elm-get     # (Optional) For sharing/using elm libraries.
 ```
 
 You may need to add `/home/evan/.cabal/bin` to your PATH to run `elm`. Your user name is probably not `evan` though, so switch it out to be your user name :)
@@ -40,6 +41,7 @@ Then, simply install the appropriate packages from the AUR:
 
 Naturally any package manager with AUR support will suffice. Optionally:
 
-```sudo aura -A elm-repl```
+```sudo aura -A elm-repl elm-get```
 
-if you desire a REPL for experimenting with Elm. Note that Arch users will not need to alter their PATH as mentioned above as libraries/executables will be properly placed automatically.
+`elm-repl` is for experimenting with Elm. `elm-get` is for downloading/publishing elm libraries.
+Note that Arch users will not need to alter their PATH as mentioned above as Haskell libraries/executables will be properly placed automatically.
