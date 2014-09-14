@@ -34,6 +34,8 @@ Server = http://xsounds.org/~haskell/core/$arch
 [haskell-happstack]
 Server = ftp://noaxiom.org/$repo/$arch
 ```
+You may also need to add and install the maintainers' keys &mdash; see full instructions at 
+[ArchHaskell](https://wiki.archlinux.org/index.php/ArchHaskell).
 
 Then, simply install the appropriate packages from the AUR:
 
