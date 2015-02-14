@@ -9,7 +9,6 @@ The goal of this wiki is to centralize helpful information about compilation.
   * [Modern Compiler Implementation in ML](http://www.cs.princeton.edu/~appel/modern/ml/) (book, SSA) &mdash; about writing compilers in an ML dialect, covers compilation of imperative languages quite a bit.
   * [Compiling with Continuations](http://www.amazon.com/Compiling-Continuations-Andrew-W-Appel/dp/052103311X) (book, CPS)
   * [Compiling with Continuations, Continued](http://research.microsoft.com/pubs/64044/compilingwithcontinuationscontinued.pdf) (paper, CPS)
-  * 
 
 ### Tail Call Elimination
 
