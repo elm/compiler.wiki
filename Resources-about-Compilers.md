@@ -17,3 +17,9 @@ The goal of this wiki is to centralize helpful information about compilation.
 ### Inlining
 
  * [The Secrets of the GHC Inliner](http://research.microsoft.com/en-us/um/people/simonpj/Papers/inlining/index.htm)
+
+
+### Error Messages
+
+  * [Top Quality Type Error Messages](http://www.open.ou.nl/bhr/TopQuality.pdf)
+  * [Helium](http://foswiki.cs.uu.nl/foswiki/Helium/WebHome) - compiler with better error messages for Haskell
